@@ -1,0 +1,182 @@
+ *{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+ }
+ 
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #181836;
+    color: white;
+    background-image: url("../assets/background-stars.svg");
+    font-family: 'League Spartan', Arial, sans-serif;
+    overflow: hidden;
+  }
+  
+  h1, h2, h3 {
+    font-family: 'Antonio', sans-serif;
+    text-transform: uppercase;
+  }
+  
+
+  .planet-container {
+    max-width: 1200px;
+    margin: 80px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+  }
+  
+  .planet-visual {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    position:relative;
+  }
+  
+  .planet-visual img {
+    width: 420px;
+    display: inline-flex;
+    position:absolute;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  
+  .planet-info h1 {
+    font-size: 68px;
+    margin-bottom: 20px;
+  }
+  
+  .planet-info p {
+    line-height: 1.8;
+    opacity: 0.8;
+    font-size: 20px;
+  }
+  .planetDemo{
+    display: inline-flex;
+    width: 200px !important; 
+    align-self: flex-start;
+    margin-top: 32px;
+  }
+  
+  #sourceLink {
+    display: inline-block;
+    margin: 15px 0;
+    color: #aaa;
+    text-decoration: underline;
+  }
+  
+  .tabs {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .tab {
+    padding: 14px 18px;
+    background: transparent;
+    border: 1px solid #333;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+    font-size: 17px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+  }
+  
+ 
+  .tab.active {
+    background: var(--planetColor);
+    border-color: var(--planetColor);
+  }
+  
+
+  
+ 
+  .stats {
+    max-width: 1200px;
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  
+  .stats div {
+    border: 1px solid #333;
+    padding: 20px;
+  }
+  
+  .stats span {
+    font-size: 12px;
+    opacity: 0.6;
+  }
+  
+  .stats strong {
+    display: block;
+    font-family: 'Antonio', sans-serif;
+    font-size: 28px;
+    margin-top: 10px;
+  }
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    border-bottom: 1px solid grey;
+  }
+  
+  .logo {
+    font-size: 40px;
+    letter-spacing: 2px;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 30px;
+  }
+  
+  .nav-links a {
+    position: relative;
+    text-decoration: none;
+    color: #aaa;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding-bottom: 8px;
+  }
+  
+  
+  .nav-links a::after {
+    content: "";  
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 3px;
+    background: var(--planetColor);
+    transition: width 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: white;
+  }
+  
+  .nav-links a:hover::after {
+    width: 100%;
+  }
+  
+  
+  .footer {
+    margin-top: -30px;
+    text-align: center;
+    padding: 50px 0;
+    border-top: 1px solid #222;
+    color: #777;
+    font-size: 18px;
+    background: transparent;
+
+  }

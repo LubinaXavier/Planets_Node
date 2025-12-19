@@ -1,0 +1,43 @@
+<%- include("partials/header") %>
+
+<main class="planet-container" style="--planetColor:<%=color%>">
+
+ 
+  <div class="planet-visual">
+    <img id="planetImage" src="<%= planet.images.planet %>" alt="<%= planet.name %>">
+  </div>
+
+
+  <div class="planet-info">
+    <h1><%= planet.name %></h1>
+
+    <p id="planetText">
+      <%= planet.overview.content %>
+    </p>
+
+    <a id="sourceLink" href="<%= planet.overview.source %>" target="_blank">
+      Source : Wikipedia
+    </a>
+
+    <div class="tabs">
+      <button class="tab active" data-type="overview">01 OVERVIEW</button>
+      <button class="tab" data-type="structure">02 INTERNAL STRUCTURE</button>
+      <button class="tab" data-type="geology">03 SURFACE GEOLOGY</button>
+    </div>
+  </div>
+
+</main>
+
+<section class="stats">
+  <div><span>ROTATION TIME</span><strong><%= planet.rotation %></strong></div>
+  <div><span>REVOLUTION TIME</span><strong><%= planet.revolution %></strong></div>
+  <div><span>RADIUS</span><strong><%= planet.radius %></strong></div>
+  <div><span>AVERAGE TEMP.</span><strong><%= planet.temperature %></strong></div>
+</section>
+
+<script>
+  const planetData = <%- JSON.stringify(planet) %>;
+</script>
+<script src="/js/planet.js"></script>
+
+<%- include("partials/footer") %>
